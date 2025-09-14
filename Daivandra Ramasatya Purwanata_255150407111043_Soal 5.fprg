@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="daivandraramasatyapurwanata"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-14 02:01:51 PM"/>
+        <attribute name="created" value="ZGFpdmFuZHJhcmFtYXNhdHlhcHVyd2FuYXRhO01BQ1M7MjAyNS0wOS0xNDswMToyNzo1NCBQTTs0NDU4"/>
+        <attribute name="edited" value="ZGFpdmFuZHJhcmFtYXNhdHlhcHVyd2FuYXRhO01BQ1M7MjAyNS0wOS0xNDswMjowMTo1MSBQTTsyOzQ1NTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Massa, Kecepatan, Ketinggian, Potensial, Kinetik, Mekanik" type="Real" array="False" size=""/>
+            <output expression="&quot;Masukan Massa&quot;" newline="True"/>
+            <input variable="Massa"/>
+            <output expression="&quot;Masukan Kecepatan&quot;" newline="True"/>
+            <input variable="Kecepatan"/>
+            <output expression="&quot;Masukan Ketinggian&quot;" newline="True"/>
+            <input variable="Ketinggian"/>
+            <assign variable="Potensial" expression="Massa*10*Ketinggian"/>
+            <assign variable="Kinetik" expression="1/2*Massa*Kecepatan*Kecepatan"/>
+            <assign variable="Mekanik" expression="Potensial+Kinetik"/>
+            <output expression="&quot;Massa = &quot; &amp; Massa" newline="True"/>
+            <output expression="&quot;Kecepatan = &quot; &amp; Kecepatan" newline="True"/>
+            <output expression="&quot;Ketinggian = &quot; &amp; Ketinggian" newline="True"/>
+            <output expression="&quot;Energi Potensial = &quot; &amp; Potensial" newline="True"/>
+            <output expression="&quot;Energi Kinetik = &quot; &amp; Kinetik" newline="True"/>
+            <output expression="&quot;Energi Mekanik = &quot; &amp; Mekanik" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
